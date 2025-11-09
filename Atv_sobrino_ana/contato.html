@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Projeto Orientado</h1>
+
+     <nav>
+
+        <a href="index.html">Home</a> | <a href="ana.html">Analice</a> | <a href="Jungkook.html">Jeon Jungkook</a> | <a
+            href="contato.html">Contato</a> | <a href="curiosidades.html">Tabela de curiosidades</a> | <a
+            href="favoritos.html">Sites Favoritos</a>
+            
+    </nav>
+
+    
+     
+
+     <form method="post" action="http://hub.fatecrl.edu.br/sobrino/recebe-v2.php">
+
+        <section class="ladoDireito">
+
+         <h2>Contato</h2> <!-- vou estruturar melhor -->
+        
+
+        <p>
+            <label for="nome">nome</label><br>
+            <input type="text" name="nome" id="nome" placeholder="Insira seu nome" autofocus required>
+        </p>
+
+        <p>
+            <label for="email">e-mail</label><br>
+            <input type="email" name="email" id="email" required placeholder="Insira seu e-mail">
+        </p>
+
+        <p>
+            <label for="assunto">assunto</label><br>
+            <select name="assunto" id="assunto" required>
+                <option value="">Selecione um assunto</option>
+                <option>Reportar problema</option>
+                <option>Negociar projeto</option>
+                <option>Indicação de vaga</option>
+                <option>Crítica construtiva</option>
+                <option>Outro</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="mensagem">mensagem</label><br>
+            <textarea name="mensagem" required id="mensagem" rows="3" cols="35" placeholder="Insira sua mensagem"></textarea > 
+        </p>
+
+        <p>
+            <label for="data">data</label><br>
+            <input type="date" name="data" id="data" required>
+        </p>
+
+        <input id="enviar" type="submit" value="Enviar">
+
+        </section>
+
+        <section class="ladoEsquerdo">
+            <img src="images/mascotepng.png" alt="Foto de mascote do Jungkook">
+        </section>
+
+
+     </form>
+    
+</body>
+</html>

@@ -1,0 +1,187 @@
+/*
+PROPRIEDADES PESQUISADAS
+
+
+
+*/
+
+* {
+     font-family: "Inter", sans-serif;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background-color:#25051c;
+    color: #ffff;
+}
+
+body::selection {
+     background-color:#75255e;
+     color: #25051c;
+}
+
+.alunos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.aluno {
+    text-align: center;
+    flex-direction: column;
+}
+
+.alunoinfo {
+    display: flex;
+    text-align: left;
+    align-items: center;
+    justify-content: center;
+    height: 450px;
+    margin: 50px;
+}
+
+.alunoinfo p {
+    text-align:start;
+}
+
+.texto {
+    padding: 40px;
+}
+
+img {
+    border-radius: 180px;
+    border-style:solid;
+    border-width: 10px;
+    border-color: rgb(255, 255, 255);
+    box-shadow: 5px 5px 50px 5px #e22b6b;}
+
+.aluno img:hover,  .alunoinfo img:hover {
+    box-shadow: 5px 5px 70px 5px #e22b6b;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin:10px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #f1d0d5;
+     font-weight: bold;
+    color: #b81a61;
+
+}
+
+h1, h2, p {
+    color: #ae2d68;
+}
+
+p {
+    flex-wrap: wrap;
+    text-align: center;
+    
+}
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #e22b6b;
+}
+
+a:hover {
+     color: #ee5f91;
+      text-decoration: underline;
+}
+
+img {
+    user-select: none;
+}
+
+
+.tabela {
+    display: flex;
+    justify-content: space-around;
+}
+
+#inverso {
+transform: scaleX(-1);
+} 
+
+.pompom {
+width: 400px;
+height: 400px;
+border: none;
+box-shadow: none;
+margin: 20px;
+}
+
+table {
+    width: 700px;
+    height: 350px;
+    user-select: none;
+}
+
+table tr{
+    background-color: #e22b6b;
+    color: #ff86dd;
+    
+}
+
+table th {
+    padding: 10px;
+    background-color: #b81a61;
+}
+
+th:hover, td:hover{
+    background-color: #e42f81;
+    color: #69024c;
+}
+
+li {
+    list-style: none;
+}
+
+li img {
+    width: 100px;
+    height: 100px;
+    border: none;
+    box-shadow: none;
+    border-radius: 0px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+
+.cardJung ul, .cardAnalice ul {
+    gap: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+}
+
+.cardJung li, .cardAnalice li {
+    background-color: #fff3f5;
+     box-shadow: 5px 5px 50px 5px #e22b6b;
+    width: 300px;
+    height: 150px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 20px;
+
+}
+
+
+
